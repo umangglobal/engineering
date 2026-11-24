@@ -57,7 +57,7 @@ export default function ExhibitionsPage() {
           BannerDate="March 23, 2025"
           BannerTag="Exhibition"
           Bannertitle="Exhibition Name"
-          BannerCaption={`Lorem ipsum dolor sit amet consectetur. Blandit dui odio morbi urna.\nNisl morbi pellentesque velit dictum purus tristique integer.`}
+          BannerCaption={`Join us at the upcoming exhibition where innovation meets excellence. Discover our latest products, engage with our experts, and explore the future of engineering solutions. Don't miss this opportunity to connect and collaborate with industry leaders.`}
         />
 
         <Box

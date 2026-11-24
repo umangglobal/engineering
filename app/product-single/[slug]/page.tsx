@@ -67,11 +67,33 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const data = await fetchproductsDescription(slug);
 
+  const siteUrl = "https://www.umangengineering.com";
+  const pageUrl = `${siteUrl}/product-single/${slug}`;
+  const title = data?.product_meta_title ?? "Product";
+  const description = data?.product_meta_description ?? "";
+
+  const imageName = data?.product_active?.trim().replace(/\s+/g, "-");
+  const image = imageName
+    ? `${siteUrl}/assets/images/products/outer-cards/${imageName}.webp`
+    : `${siteUrl}/assets/images/og-default.webp`; // fallback image
+
   return {
-    title: data?.product_meta_title ?? "Product",
-    description: data?.product_meta_description ?? "",
-    alternates: {
-      canonical: `https://www.umangengineering.com/product-single/${slug}`,
+    title,
+    description,
+    alternates: { canonical: pageUrl },
+    openGraph: {
+      type: "website",
+      siteName: "Umang Engineering",
+      url: pageUrl,
+      title,
+      description,
+      images: [{ url: image, width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image],
     },
   };
 }
