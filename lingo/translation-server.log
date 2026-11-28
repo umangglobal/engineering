@@ -16754,3 +16754,386 @@ Please retry in 48.103463367s.
 2026-11-17T06:18:15.986Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
 2026-11-17T06:18:16.476Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
 2026-11-17T06:18:46.444Z [DEBUG] [Lingo.dev] WebSocket client disconnected. Total clients: 1
+2026-11-28T03:55:21.576Z [INFO] [Lingo.dev] Port 60000 is available, starting new server...
+2026-11-28T03:55:36.052Z [INFO] [Lingo.dev] 🔧 Initializing translator...
+2026-11-28T03:55:36.090Z [DEBUG] [Lingo.dev] Starting translation server on port 60000
+2026-11-28T03:55:36.101Z [INFO] [Lingo.dev] Translation server listening on http://127.0.0.1:60000
+2026-11-28T03:55:36.103Z [INFO] [Lingo.dev] WebSocket server initialized
+2026-11-28T03:59:04.625Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:05.395Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:05.405Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:05.436Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:05.468Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b70816a6e01d"]}
+2026-11-28T03:59:05.653Z [DEBUG] [Lingo.dev] Parsed hashes: b70816a6e01d
+2026-11-28T03:59:05.729Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:06.038Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:06.097Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:06.109Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:06.112Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["c7325da522d3"]}
+2026-11-28T03:59:06.114Z [DEBUG] [Lingo.dev] Parsed hashes: c7325da522d3
+2026-11-28T03:59:06.120Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:06.122Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:06.125Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:06.128Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:06.133Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b9da79787ae3","96802c608bda"]}
+2026-11-28T03:59:06.135Z [DEBUG] [Lingo.dev] Parsed hashes: b9da79787ae3,96802c608bda
+2026-11-28T03:59:06.137Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:06.139Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:06.141Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:06.143Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:06.145Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["37ad9143e27a","b29af1a692c2","de67029fca5e","8d20a8d33fa3"]}
+2026-11-28T03:59:06.147Z [DEBUG] [Lingo.dev] Parsed hashes: 37ad9143e27a,b29af1a692c2,de67029fca5e,8d20a8d33fa3
+2026-11-28T03:59:06.148Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:06.151Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:06.153Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:06.156Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:06.158Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["cafec0306dd0","b294c1f29c75","58f645544b92","77811f40d68d","1dbed2a1f6d6","c625ed4dae6f","69c7affd3d0b","1ad287016890"]}
+2026-11-28T03:59:06.161Z [DEBUG] [Lingo.dev] Parsed hashes: cafec0306dd0,b294c1f29c75,58f645544b92,77811f40d68d,1dbed2a1f6d6,c625ed4dae6f,69c7affd3d0b,1ad287016890
+2026-11-28T03:59:06.163Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:06.164Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:06.167Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:06.169Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:06.171Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:06.174Z [INFO] [Lingo.dev] 🔄 Translating 1 hashes to en
+2026-11-28T03:59:06.176Z [DEBUG] [Lingo.dev] 🔄 Hashes: b70816a6e01d
+2026-11-28T03:59:06.178Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T03:59:06.181Z [INFO] [Lingo.dev] 🔄 Translating 1 hashes to en
+2026-11-28T03:59:06.185Z [DEBUG] [Lingo.dev] 🔄 Hashes: c7325da522d3
+2026-11-28T03:59:06.187Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:06.189Z [DEBUG] [Lingo.dev] 🔄 Hashes: b9da79787ae3, 96802c608bda
+2026-11-28T03:59:06.191Z [INFO] [Lingo.dev] 🔄 Translating 4 hashes to en
+2026-11-28T03:59:06.193Z [DEBUG] [Lingo.dev] 🔄 Hashes: 37ad9143e27a, b29af1a692c2, de67029fca5e, 8d20a8d33fa3
+2026-11-28T03:59:06.194Z [INFO] [Lingo.dev] 🔄 Translating 8 hashes to en
+2026-11-28T03:59:06.195Z [DEBUG] [Lingo.dev] 🔄 Hashes: cafec0306dd0, b294c1f29c75, 58f645544b92, 77811f40d68d, 1dbed2a1f6d6, c625ed4dae6f, 69c7affd3d0b, 1ad287016890
+2026-11-28T03:59:06.197Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:06.198Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:06.203Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:06.205Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:06.213Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b70816a6e01d"]}
+2026-11-28T03:59:06.218Z [DEBUG] [Lingo.dev] Parsed hashes: b70816a6e01d
+2026-11-28T03:59:06.220Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:06.224Z [INFO] [Lingo.dev] 🔄 Translating 1 hashes to en
+2026-11-28T03:59:06.226Z [DEBUG] [Lingo.dev] 🔄 Hashes: b70816a6e01d
+2026-11-28T03:59:06.228Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:06.230Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:06.231Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:06.233Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:06.235Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["c7325da522d3"]}
+2026-11-28T03:59:06.238Z [DEBUG] [Lingo.dev] Parsed hashes: c7325da522d3
+2026-11-28T03:59:06.240Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:06.242Z [INFO] [Lingo.dev] 🔄 Translating 1 hashes to en
+2026-11-28T03:59:06.244Z [DEBUG] [Lingo.dev] 🔄 Hashes: c7325da522d3
+2026-11-28T03:59:06.245Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:06.247Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:06.249Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:06.252Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:06.254Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["cafec0306dd0","b294c1f29c75","58f645544b92","77811f40d68d","1dbed2a1f6d6","c625ed4dae6f","69c7affd3d0b","1ad287016890"]}
+2026-11-28T03:59:06.257Z [DEBUG] [Lingo.dev] Parsed hashes: cafec0306dd0,b294c1f29c75,58f645544b92,77811f40d68d,1dbed2a1f6d6,c625ed4dae6f,69c7affd3d0b,1ad287016890
+2026-11-28T03:59:06.259Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:06.261Z [INFO] [Lingo.dev] 🔄 Translating 8 hashes to en
+2026-11-28T03:59:06.263Z [DEBUG] [Lingo.dev] 🔄 Hashes: cafec0306dd0, b294c1f29c75, 58f645544b92, 77811f40d68d, 1dbed2a1f6d6, c625ed4dae6f, 69c7affd3d0b, 1ad287016890
+2026-11-28T03:59:06.607Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T03:59:09.808Z [DEBUG] [Lingo.dev] WebSocket client connected. Total clients: 1
+2026-11-28T03:59:10.280Z [INFO] [Lingo.dev] 📥 Received: OPTIONS /translations/en
+2026-11-28T03:59:10.285Z [INFO] [Lingo.dev] 🔄 Processing: OPTIONS /translations/en
+2026-11-28T03:59:10.386Z [DEBUG] [Lingo.dev] OPTIONS /translations/en
+2026-11-28T03:59:10.392Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:10.395Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:10.397Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:10.399Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:10.403Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["04bbce843f7a","751bdbc2d3e4","2bfc3be8db8e","4b5495566530","e2e08f61fa47","f68ab51ca8fa","d54e5d428944","f1a1040ce398","ac16b9c5f964","4e1f9fd94e9a","0eed0fb367a1","5e5bdaad7ca0","e680a9bffbcd","831b4aaeb270","7f2870d00425","1f12cb09accd","e16b1bf5a842","46fd51ceffe8","937d7911d88a","49132627a767","5a6a936dfef9","4fede9e34789","4211789588f7","ea415d4e185a","9c3a841af187","223abfd8ce7a","8b5b30ef76b6","e205e1b7d0eb","d855d31f77cb","6213dd768099","f735b2c74608","7e87a13fe47b","5525f5b2a386","f4b2a5db1800","e3a124a7a8ee"]}
+2026-11-28T03:59:10.406Z [DEBUG] [Lingo.dev] Parsed hashes: 04bbce843f7a,751bdbc2d3e4,2bfc3be8db8e,4b5495566530,e2e08f61fa47,f68ab51ca8fa,d54e5d428944,f1a1040ce398,ac16b9c5f964,4e1f9fd94e9a,0eed0fb367a1,5e5bdaad7ca0,e680a9bffbcd,831b4aaeb270,7f2870d00425,1f12cb09accd,e16b1bf5a842,46fd51ceffe8,937d7911d88a,49132627a767,5a6a936dfef9,4fede9e34789,4211789588f7,ea415d4e185a,9c3a841af187,223abfd8ce7a,8b5b30ef76b6,e205e1b7d0eb,d855d31f77cb,6213dd768099,f735b2c74608,7e87a13fe47b,5525f5b2a386,f4b2a5db1800,e3a124a7a8ee
+2026-11-28T03:59:10.409Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:10.411Z [INFO] [Lingo.dev] 🔄 Translating 35 hashes to en
+2026-11-28T03:59:10.414Z [DEBUG] [Lingo.dev] 🔄 Hashes: 04bbce843f7a, 751bdbc2d3e4, 2bfc3be8db8e, 4b5495566530, e2e08f61fa47, f68ab51ca8fa, d54e5d428944, f1a1040ce398, ac16b9c5f964, 4e1f9fd94e9a, 0eed0fb367a1, 5e5bdaad7ca0, e680a9bffbcd, 831b4aaeb270, 7f2870d00425, 1f12cb09accd, e16b1bf5a842, 46fd51ceffe8, 937d7911d88a, 49132627a767, 5a6a936dfef9, 4fede9e34789, 4211789588f7, ea415d4e185a, 9c3a841af187, 223abfd8ce7a, 8b5b30ef76b6, e205e1b7d0eb, d855d31f77cb, 6213dd768099, f735b2c74608, 7e87a13fe47b, 5525f5b2a386, f4b2a5db1800, e3a124a7a8ee
+2026-11-28T03:59:10.416Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T03:59:10.896Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T03:59:11.716Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:11.751Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:11.758Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:11.761Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:11.764Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["04bbce843f7a","751bdbc2d3e4","2bfc3be8db8e","4b5495566530","e2e08f61fa47","f68ab51ca8fa","d54e5d428944","f1a1040ce398","ac16b9c5f964","4e1f9fd94e9a","0eed0fb367a1","5e5bdaad7ca0","e680a9bffbcd","831b4aaeb270","7f2870d00425","1f12cb09accd","e16b1bf5a842","46fd51ceffe8","937d7911d88a","49132627a767","5a6a936dfef9","4fede9e34789","4211789588f7","ea415d4e185a","9c3a841af187","223abfd8ce7a","8b5b30ef76b6","e205e1b7d0eb","d855d31f77cb","6213dd768099","f735b2c74608","7e87a13fe47b","5525f5b2a386","f4b2a5db1800","e3a124a7a8ee","fbd911b6b821","2f6910c2ac2e","f14ee0ff2e92","a3da8f0bd818","265fa6472db2","e022429344a5","d8b1b13d7659","174b7907fdde","0af389558f11","b818dd2a438e","422140e7c1a0","a26d728d6a70","37eb8de02bc8","3f8ca8302ced","5eac2cc67fa0","4e33c100a068","dd9b264bd5da","05e9df0165fb","ad471742adb3","eb6e3235d230","aa7538598785","4b294497ffb7","16dfabf842c6"]}
+2026-11-28T03:59:11.771Z [DEBUG] [Lingo.dev] Parsed hashes: 04bbce843f7a,751bdbc2d3e4,2bfc3be8db8e,4b5495566530,e2e08f61fa47,f68ab51ca8fa,d54e5d428944,f1a1040ce398,ac16b9c5f964,4e1f9fd94e9a,0eed0fb367a1,5e5bdaad7ca0,e680a9bffbcd,831b4aaeb270,7f2870d00425,1f12cb09accd,e16b1bf5a842,46fd51ceffe8,937d7911d88a,49132627a767,5a6a936dfef9,4fede9e34789,4211789588f7,ea415d4e185a,9c3a841af187,223abfd8ce7a,8b5b30ef76b6,e205e1b7d0eb,d855d31f77cb,6213dd768099,f735b2c74608,7e87a13fe47b,5525f5b2a386,f4b2a5db1800,e3a124a7a8ee,fbd911b6b821,2f6910c2ac2e,f14ee0ff2e92,a3da8f0bd818,265fa6472db2,e022429344a5,d8b1b13d7659,174b7907fdde,0af389558f11,b818dd2a438e,422140e7c1a0,a26d728d6a70,37eb8de02bc8,3f8ca8302ced,5eac2cc67fa0,4e33c100a068,dd9b264bd5da,05e9df0165fb,ad471742adb3,eb6e3235d230,aa7538598785,4b294497ffb7,16dfabf842c6
+2026-11-28T03:59:11.776Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:11.779Z [INFO] [Lingo.dev] 🔄 Translating 58 hashes to en
+2026-11-28T03:59:11.781Z [DEBUG] [Lingo.dev] 🔄 Hashes: 04bbce843f7a, 751bdbc2d3e4, 2bfc3be8db8e, 4b5495566530, e2e08f61fa47, f68ab51ca8fa, d54e5d428944, f1a1040ce398, ac16b9c5f964, 4e1f9fd94e9a, 0eed0fb367a1, 5e5bdaad7ca0, e680a9bffbcd, 831b4aaeb270, 7f2870d00425, 1f12cb09accd, e16b1bf5a842, 46fd51ceffe8, 937d7911d88a, 49132627a767, 5a6a936dfef9, 4fede9e34789, 4211789588f7, ea415d4e185a, 9c3a841af187, 223abfd8ce7a, 8b5b30ef76b6, e205e1b7d0eb, d855d31f77cb, 6213dd768099, f735b2c74608, 7e87a13fe47b, 5525f5b2a386, f4b2a5db1800, e3a124a7a8ee, fbd911b6b821, 2f6910c2ac2e, f14ee0ff2e92, a3da8f0bd818, 265fa6472db2, e022429344a5, d8b1b13d7659, 174b7907fdde, 0af389558f11, b818dd2a438e, 422140e7c1a0, a26d728d6a70, 37eb8de02bc8, 3f8ca8302ced, 5eac2cc67fa0, 4e33c100a068, dd9b264bd5da, 05e9df0165fb, ad471742adb3, eb6e3235d230, aa7538598785, 4b294497ffb7, 16dfabf842c6
+2026-11-28T03:59:11.783Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T03:59:12.113Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:12.137Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:12.142Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:12.147Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:12.150Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["fbd911b6b821","2f6910c2ac2e","f14ee0ff2e92","a3da8f0bd818","265fa6472db2","e022429344a5","d8b1b13d7659","174b7907fdde","0af389558f11","b818dd2a438e","422140e7c1a0","a26d728d6a70","37eb8de02bc8","3f8ca8302ced","5eac2cc67fa0","4e33c100a068","dd9b264bd5da","05e9df0165fb","ad471742adb3","eb6e3235d230","aa7538598785","4b294497ffb7","16dfabf842c6"]}
+2026-11-28T03:59:12.154Z [DEBUG] [Lingo.dev] Parsed hashes: fbd911b6b821,2f6910c2ac2e,f14ee0ff2e92,a3da8f0bd818,265fa6472db2,e022429344a5,d8b1b13d7659,174b7907fdde,0af389558f11,b818dd2a438e,422140e7c1a0,a26d728d6a70,37eb8de02bc8,3f8ca8302ced,5eac2cc67fa0,4e33c100a068,dd9b264bd5da,05e9df0165fb,ad471742adb3,eb6e3235d230,aa7538598785,4b294497ffb7,16dfabf842c6
+2026-11-28T03:59:12.157Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:12.159Z [INFO] [Lingo.dev] 🔄 Translating 23 hashes to en
+2026-11-28T03:59:12.161Z [DEBUG] [Lingo.dev] 🔄 Hashes: fbd911b6b821, 2f6910c2ac2e, f14ee0ff2e92, a3da8f0bd818, 265fa6472db2, e022429344a5, d8b1b13d7659, 174b7907fdde, 0af389558f11, b818dd2a438e, 422140e7c1a0, a26d728d6a70, 37eb8de02bc8, 3f8ca8302ced, 5eac2cc67fa0, 4e33c100a068, dd9b264bd5da, 05e9df0165fb, ad471742adb3, eb6e3235d230, aa7538598785, 4b294497ffb7, 16dfabf842c6
+2026-11-28T03:59:12.643Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T03:59:12.957Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:12.991Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:12.994Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:12.995Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:12.997Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["2e88eafa770d"]}
+2026-11-28T03:59:13.001Z [DEBUG] [Lingo.dev] Parsed hashes: 2e88eafa770d
+2026-11-28T03:59:13.005Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:13.008Z [INFO] [Lingo.dev] 🔄 Translating 1 hashes to en
+2026-11-28T03:59:13.010Z [DEBUG] [Lingo.dev] 🔄 Hashes: 2e88eafa770d
+2026-11-28T03:59:13.012Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T03:59:13.501Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T03:59:26.841Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:26.909Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:26.928Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:26.934Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:26.937Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["2455ceaa09ef","a09b7a8472e3"]}
+2026-11-28T03:59:26.993Z [DEBUG] [Lingo.dev] Parsed hashes: 2455ceaa09ef,a09b7a8472e3
+2026-11-28T03:59:27.039Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:27.043Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:27.046Z [DEBUG] [Lingo.dev] 🔄 Hashes: 2455ceaa09ef, a09b7a8472e3
+2026-11-28T03:59:27.051Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T03:59:27.055Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:27.059Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:27.066Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:27.070Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:27.072Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b9da79787ae3","96802c608bda"]}
+2026-11-28T03:59:27.074Z [DEBUG] [Lingo.dev] Parsed hashes: b9da79787ae3,96802c608bda
+2026-11-28T03:59:27.075Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:27.077Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:27.078Z [DEBUG] [Lingo.dev] 🔄 Hashes: b9da79787ae3, 96802c608bda
+2026-11-28T03:59:27.081Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:27.084Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:27.086Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:27.088Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:27.090Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["42e103fccdc6","3519219ec060"]}
+2026-11-28T03:59:27.092Z [DEBUG] [Lingo.dev] Parsed hashes: 42e103fccdc6,3519219ec060
+2026-11-28T03:59:27.093Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:27.095Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:27.096Z [DEBUG] [Lingo.dev] 🔄 Hashes: 42e103fccdc6, 3519219ec060
+2026-11-28T03:59:27.498Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T03:59:28.656Z [INFO] [Lingo.dev] 📥 Received: OPTIONS /translations/en
+2026-11-28T03:59:28.659Z [INFO] [Lingo.dev] 🔄 Processing: OPTIONS /translations/en
+2026-11-28T03:59:28.694Z [DEBUG] [Lingo.dev] OPTIONS /translations/en
+2026-11-28T03:59:28.704Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:28.711Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:28.728Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:28.742Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:28.750Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["dd1216b3c5fa","3b56952da057"]}
+2026-11-28T03:59:28.755Z [DEBUG] [Lingo.dev] Parsed hashes: dd1216b3c5fa,3b56952da057
+2026-11-28T03:59:28.760Z [DEBUG] [Lingo.dev] Reloaded metadata: 362 entries
+2026-11-28T03:59:28.767Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:28.774Z [DEBUG] [Lingo.dev] 🔄 Hashes: dd1216b3c5fa, 3b56952da057
+2026-11-28T03:59:28.776Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T03:59:29.254Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T03:59:47.737Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:47.782Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:47.794Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:47.796Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:47.800Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["eca9e8c683ee","259258614259"]}
+2026-11-28T03:59:47.813Z [DEBUG] [Lingo.dev] Parsed hashes: eca9e8c683ee,259258614259
+2026-11-28T03:59:47.816Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:47.818Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:47.819Z [DEBUG] [Lingo.dev] 🔄 Hashes: eca9e8c683ee, 259258614259
+2026-11-28T03:59:47.821Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T03:59:47.823Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:47.824Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:47.825Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:47.827Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:47.829Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b9da79787ae3","96802c608bda"]}
+2026-11-28T03:59:47.832Z [DEBUG] [Lingo.dev] Parsed hashes: b9da79787ae3,96802c608bda
+2026-11-28T03:59:47.835Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:47.840Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:47.842Z [DEBUG] [Lingo.dev] 🔄 Hashes: b9da79787ae3, 96802c608bda
+2026-11-28T03:59:48.305Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T03:59:49.564Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:49.670Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:49.687Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:49.690Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:49.692Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["d5037c9ccab6","7abf1f7d0ac0","52529944084b"]}
+2026-11-28T03:59:49.782Z [DEBUG] [Lingo.dev] Parsed hashes: d5037c9ccab6,7abf1f7d0ac0,52529944084b
+2026-11-28T03:59:49.803Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:49.806Z [INFO] [Lingo.dev] 🔄 Translating 3 hashes to en
+2026-11-28T03:59:49.818Z [DEBUG] [Lingo.dev] 🔄 Hashes: d5037c9ccab6, 7abf1f7d0ac0, 52529944084b
+2026-11-28T03:59:49.820Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T03:59:49.821Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:49.822Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:49.823Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:49.824Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:49.825Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b1147ab736ec","862b44260cf2"]}
+2026-11-28T03:59:49.827Z [DEBUG] [Lingo.dev] Parsed hashes: b1147ab736ec,862b44260cf2
+2026-11-28T03:59:49.830Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:49.832Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:49.833Z [DEBUG] [Lingo.dev] 🔄 Hashes: b1147ab736ec, 862b44260cf2
+2026-11-28T03:59:49.835Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:49.837Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:49.839Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:49.840Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:49.841Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b1147ab736ec","862b44260cf2"]}
+2026-11-28T03:59:49.842Z [DEBUG] [Lingo.dev] Parsed hashes: b1147ab736ec,862b44260cf2
+2026-11-28T03:59:49.844Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:49.846Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:49.848Z [DEBUG] [Lingo.dev] 🔄 Hashes: b1147ab736ec, 862b44260cf2
+2026-11-28T03:59:49.850Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:49.852Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:49.853Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:49.855Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:49.858Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["d5037c9ccab6","7abf1f7d0ac0","52529944084b"]}
+2026-11-28T03:59:49.861Z [DEBUG] [Lingo.dev] Parsed hashes: d5037c9ccab6,7abf1f7d0ac0,52529944084b
+2026-11-28T03:59:49.864Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:49.867Z [INFO] [Lingo.dev] 🔄 Translating 3 hashes to en
+2026-11-28T03:59:49.870Z [DEBUG] [Lingo.dev] 🔄 Hashes: d5037c9ccab6, 7abf1f7d0ac0, 52529944084b
+2026-11-28T03:59:50.318Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T03:59:50.491Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:50.553Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:50.581Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:50.584Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:50.587Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["eca9e8c683ee","259258614259"]}
+2026-11-28T03:59:50.590Z [DEBUG] [Lingo.dev] Parsed hashes: eca9e8c683ee,259258614259
+2026-11-28T03:59:50.592Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:50.595Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:50.600Z [DEBUG] [Lingo.dev] 🔄 Hashes: eca9e8c683ee, 259258614259
+2026-11-28T03:59:50.603Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T03:59:50.605Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:50.609Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:50.611Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:50.615Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:50.617Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b9da79787ae3","96802c608bda"]}
+2026-11-28T03:59:50.619Z [DEBUG] [Lingo.dev] Parsed hashes: b9da79787ae3,96802c608bda
+2026-11-28T03:59:50.624Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:50.625Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:50.628Z [DEBUG] [Lingo.dev] 🔄 Hashes: b9da79787ae3, 96802c608bda
+2026-11-28T03:59:50.836Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:50.941Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:51.016Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:51.034Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:51.053Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["d5037c9ccab6","7abf1f7d0ac0","52529944084b"]}
+2026-11-28T03:59:51.055Z [DEBUG] [Lingo.dev] Parsed hashes: d5037c9ccab6,7abf1f7d0ac0,52529944084b
+2026-11-28T03:59:51.057Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:51.060Z [INFO] [Lingo.dev] 🔄 Translating 3 hashes to en
+2026-11-28T03:59:51.068Z [DEBUG] [Lingo.dev] 🔄 Hashes: d5037c9ccab6, 7abf1f7d0ac0, 52529944084b
+2026-11-28T03:59:51.072Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:51.074Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:51.079Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:51.085Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:51.087Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b1147ab736ec","862b44260cf2"]}
+2026-11-28T03:59:51.089Z [DEBUG] [Lingo.dev] Parsed hashes: b1147ab736ec,862b44260cf2
+2026-11-28T03:59:51.091Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:51.107Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:51.109Z [DEBUG] [Lingo.dev] 🔄 Hashes: b1147ab736ec, 862b44260cf2
+2026-11-28T03:59:51.115Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:51.117Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:51.120Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:51.121Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:51.122Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b1147ab736ec","862b44260cf2"]}
+2026-11-28T03:59:51.124Z [DEBUG] [Lingo.dev] Parsed hashes: b1147ab736ec,862b44260cf2
+2026-11-28T03:59:51.125Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:51.127Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T03:59:51.132Z [DEBUG] [Lingo.dev] 🔄 Hashes: b1147ab736ec, 862b44260cf2
+2026-11-28T03:59:51.134Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T03:59:51.136Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T03:59:51.138Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T03:59:51.139Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T03:59:51.140Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["d5037c9ccab6","7abf1f7d0ac0","52529944084b"]}
+2026-11-28T03:59:51.141Z [DEBUG] [Lingo.dev] Parsed hashes: d5037c9ccab6,7abf1f7d0ac0,52529944084b
+2026-11-28T03:59:51.143Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T03:59:51.145Z [INFO] [Lingo.dev] 🔄 Translating 3 hashes to en
+2026-11-28T03:59:51.148Z [DEBUG] [Lingo.dev] 🔄 Hashes: d5037c9ccab6, 7abf1f7d0ac0, 52529944084b
+2026-11-28T03:59:51.547Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T05:19:48.557Z [INFO] [Lingo.dev] 📥 Received: OPTIONS /translations/en
+2026-11-28T05:19:48.628Z [INFO] [Lingo.dev] 🔄 Processing: OPTIONS /translations/en
+2026-11-28T05:19:48.638Z [DEBUG] [Lingo.dev] OPTIONS /translations/en
+2026-11-28T05:19:48.639Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:19:48.641Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:19:48.646Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:19:48.648Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:19:48.652Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["eb66e84c9ee8","4b78a4988673","34932a705e87"]}
+2026-11-28T05:19:48.653Z [DEBUG] [Lingo.dev] Parsed hashes: eb66e84c9ee8,4b78a4988673,34932a705e87
+2026-11-28T05:19:48.655Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:19:48.658Z [INFO] [Lingo.dev] 🔄 Translating 3 hashes to en
+2026-11-28T05:19:48.660Z [DEBUG] [Lingo.dev] 🔄 Hashes: eb66e84c9ee8, 4b78a4988673, 34932a705e87
+2026-11-28T05:19:48.664Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T05:19:49.138Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T05:19:52.215Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:19:52.284Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:19:52.296Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:19:52.317Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:19:52.319Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["2455ceaa09ef","a09b7a8472e3"]}
+2026-11-28T05:19:52.332Z [DEBUG] [Lingo.dev] Parsed hashes: 2455ceaa09ef,a09b7a8472e3
+2026-11-28T05:19:52.334Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:19:52.335Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T05:19:52.337Z [DEBUG] [Lingo.dev] 🔄 Hashes: 2455ceaa09ef, a09b7a8472e3
+2026-11-28T05:19:52.339Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T05:19:52.340Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:19:52.342Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:19:52.344Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:19:52.345Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:19:52.348Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b9da79787ae3","96802c608bda"]}
+2026-11-28T05:19:52.349Z [DEBUG] [Lingo.dev] Parsed hashes: b9da79787ae3,96802c608bda
+2026-11-28T05:19:52.350Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:19:52.352Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T05:19:52.353Z [DEBUG] [Lingo.dev] 🔄 Hashes: b9da79787ae3, 96802c608bda
+2026-11-28T05:19:52.354Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:19:52.356Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:19:52.358Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:19:52.360Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:19:52.362Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["42e103fccdc6","3519219ec060"]}
+2026-11-28T05:19:52.391Z [DEBUG] [Lingo.dev] Parsed hashes: 42e103fccdc6,3519219ec060
+2026-11-28T05:19:52.551Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:19:52.554Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T05:19:52.556Z [DEBUG] [Lingo.dev] 🔄 Hashes: 42e103fccdc6, 3519219ec060
+2026-11-28T05:19:52.826Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T05:19:59.120Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:19:59.169Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:19:59.185Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:19:59.197Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:19:59.200Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["eca9e8c683ee","259258614259"]}
+2026-11-28T05:19:59.202Z [DEBUG] [Lingo.dev] Parsed hashes: eca9e8c683ee,259258614259
+2026-11-28T05:19:59.204Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:19:59.205Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T05:19:59.207Z [DEBUG] [Lingo.dev] 🔄 Hashes: eca9e8c683ee, 259258614259
+2026-11-28T05:19:59.209Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T05:19:59.211Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:19:59.212Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:19:59.214Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:19:59.215Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:19:59.217Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b9da79787ae3","96802c608bda"]}
+2026-11-28T05:19:59.220Z [DEBUG] [Lingo.dev] Parsed hashes: b9da79787ae3,96802c608bda
+2026-11-28T05:19:59.221Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:19:59.223Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T05:19:59.225Z [DEBUG] [Lingo.dev] 🔄 Hashes: b9da79787ae3, 96802c608bda
+2026-11-28T05:19:59.697Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-11-28T05:19:59.945Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:20:00.036Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:20:00.071Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:20:00.139Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:20:00.151Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["d5037c9ccab6","7abf1f7d0ac0","52529944084b"]}
+2026-11-28T05:20:00.152Z [DEBUG] [Lingo.dev] Parsed hashes: d5037c9ccab6,7abf1f7d0ac0,52529944084b
+2026-11-28T05:20:00.154Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:20:00.155Z [INFO] [Lingo.dev] 🔄 Translating 3 hashes to en
+2026-11-28T05:20:00.157Z [DEBUG] [Lingo.dev] 🔄 Hashes: d5037c9ccab6, 7abf1f7d0ac0, 52529944084b
+2026-11-28T05:20:00.159Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
+2026-11-28T05:20:00.161Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:20:00.163Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:20:00.165Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:20:00.166Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:20:00.167Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b1147ab736ec","862b44260cf2"]}
+2026-11-28T05:20:00.169Z [DEBUG] [Lingo.dev] Parsed hashes: b1147ab736ec,862b44260cf2
+2026-11-28T05:20:00.170Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:20:00.172Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T05:20:00.173Z [DEBUG] [Lingo.dev] 🔄 Hashes: b1147ab736ec, 862b44260cf2
+2026-11-28T05:20:00.175Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:20:00.179Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:20:00.181Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:20:00.182Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:20:00.184Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["b1147ab736ec","862b44260cf2"]}
+2026-11-28T05:20:00.186Z [DEBUG] [Lingo.dev] Parsed hashes: b1147ab736ec,862b44260cf2
+2026-11-28T05:20:00.187Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:20:00.189Z [INFO] [Lingo.dev] 🔄 Translating 2 hashes to en
+2026-11-28T05:20:00.190Z [DEBUG] [Lingo.dev] 🔄 Hashes: b1147ab736ec, 862b44260cf2
+2026-11-28T05:20:00.191Z [INFO] [Lingo.dev] 📥 Received: POST /translations/en
+2026-11-28T05:20:00.193Z [INFO] [Lingo.dev] 🔄 Processing: POST /translations/en
+2026-11-28T05:20:00.194Z [DEBUG] [Lingo.dev] POST /translations/en
+2026-11-28T05:20:00.196Z [DEBUG] [Lingo.dev] Reading request body...
+2026-11-28T05:20:00.198Z [DEBUG] [Lingo.dev] Chunk read, body: {"hashes":["d5037c9ccab6","7abf1f7d0ac0","52529944084b"]}
+2026-11-28T05:20:00.200Z [DEBUG] [Lingo.dev] Parsed hashes: d5037c9ccab6,7abf1f7d0ac0,52529944084b
+2026-11-28T05:20:00.201Z [DEBUG] [Lingo.dev] Reloaded metadata: 367 entries
+2026-11-28T05:20:00.203Z [INFO] [Lingo.dev] 🔄 Translating 3 hashes to en
+2026-11-28T05:20:00.205Z [DEBUG] [Lingo.dev] 🔄 Hashes: d5037c9ccab6, 7abf1f7d0ac0, 52529944084b
+2026-11-28T05:20:00.648Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
