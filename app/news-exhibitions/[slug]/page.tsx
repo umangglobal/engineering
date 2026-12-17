@@ -21,10 +21,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const data = await fetchNewsExhibitionsDescription(slug);
 
   return {
-    title: (data?.ne_title as string) ?? "News & Exhibitions | Umang Engineering",
+    title: (data?.ne_title as string) ?? "News & Exhibitions | Umang",
     description: (data?.ne_meta_desc as string) ?? "Keep up with the latest in Engineering!",
     alternates: {
-      canonical: `https://www.umangen.com/news-exhibitions/${slug}`,
+      canonical: `https://www.umangengineering.com/news-exhibitions/${slug}`,
     },
   };
 }

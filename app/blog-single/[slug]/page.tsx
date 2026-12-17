@@ -18,13 +18,36 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const data = await fetchBlogsDescription(slug);
 
+  const siteUrl = "https://www.umangengineering.com";
+  const pageUrl = `https://www.umangengineering.com/blog-single/${slug}`;
+  const title = data?.g_title ?? "Blog";
+  const description = data?.g_meta_description ?? "";
+
+  const imageName = data?.g_img;
+  const image = imageName
+    ? `${siteUrl}/assets/images/blogs/${imageName}.webp`
+    : `${siteUrl}/assets/images/og-default.webp`; // fallback image
+
   return {
-    title: data?.g_title ?? "Blog",
-    description: data?.g_meta_description ?? "",
-    alternates: {
-      canonical: `https://www.umangengineering.com/blog-single/${slug}`,
+    title,
+    description,
+    alternates: { canonical: pageUrl },
+    openGraph: {
+      type: "website",
+      siteName: "Umang Engineering",
+      url: pageUrl,
+      title,
+      description,
+      images: [{ url: image, width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image],
     },
   };
+
 }
 
 // ---- Page ----

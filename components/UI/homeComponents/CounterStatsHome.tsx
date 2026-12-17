@@ -16,10 +16,10 @@ interface StatCardProps {
 }
 
 const stats: Stat[] = [
-  { number: 44,   label: "Years in the Industry",      suffix: ""  },
-  { number: 10000, label: "Successful Projects",        suffix: "+" },
-  { number: 2500,  label: "Happy Customers",            suffix: "+" },
-  { number: 2000,  label: "Ingredients Encapsulated",   suffix: "+" },
+  { number: 45,   label: "Years in the Industry",      suffix: ""  },
+  { number: 1420, label: "Machines Installed",        suffix: "+" },
+  { number: 2100,  label: "Happy Customers",            suffix: "+" },
+  { number: 700,  label: "Ingredients Encapsulated",   suffix: "+" },
 ];
 
 const StatCard = ({ number, label, suffix }: StatCardProps) => {

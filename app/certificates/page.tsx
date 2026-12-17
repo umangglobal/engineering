@@ -42,8 +42,8 @@ const CertificatesPageSchema = {
 
 // ---- Metadata ----
 export const metadata: Metadata = {
-  title: "Professional Certificates | Umang engineering",
-  description: "Advance your knowledge and career with Umang engineering's Professional Certificates. Discover specialized training that sets you apart in the industry.",
+  title: "Certificates and Quality Documents | Umang Engineering",
+  description: "View Umang's certificates with issuing body, certificate number and expiry date. Download copies for your supplier audit.",
   alternates: {
     canonical: "https://www.umangengineering.com/certificates",
   },

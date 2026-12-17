@@ -234,6 +234,17 @@ export const Footer = () => {
             <SocialLinks />
           </Box>
         </Box>
+        <Typography
+              sx={{
+                color: "white",
+                fontSize: "16px",
+                fontFamily: "Jost-sb",
+                fontWeight: 500,
+                textAlign: "center",
+              }}
+            >
+              Umang Global Group · Global leaders in encapsulation, actives coating and Machines · Since 1982
+            </Typography>
       </Container>
     </Box>
   );

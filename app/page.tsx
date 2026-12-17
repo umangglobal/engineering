@@ -13,8 +13,8 @@ const HomePageSchema = {
 }
 
 export const metadata: Metadata = {
-  title: "Umang Engineering Encapsulation Machinery | Innovative Solutions",
-  description: "Umang Engineering offers top-of-the-line encapsulation machinery and innovative solutions. Learn more about our advanced technology and services now!.",
+  title: "Encapsulation and Coating Machines | Umang Engineering",
+  description: "From the global leaders in encapsulation: extruder-spheronizers, Wurster fluid beds and coating lines, proven in our own plants. Book a lab trial.",
   alternates: {
     canonical: "https://www.umangengineering.com/",
   },

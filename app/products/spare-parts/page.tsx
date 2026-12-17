@@ -110,10 +110,10 @@ const SparePartsPageSchema = {
 
 // ---- Metadata ----
 export const metadata: Metadata = {
-  title: "Spare Parts | Umang Engineering",
-  description: "Explore Umang Engineering's comprehensive spare parts catalog, showcasing high-quality components for your manufacturing needs.",
+  title: "Spare Parts for Umang Machines | Umang Engineering",
+  description: "Genuine spare parts for Umang extruders, spheronizers, coaters and fluid beds. Send your machine model for a quote.",
   alternates: {
-    canonical: "https://www.umangengineering.com/spare-parts",
+    canonical: "https://www.umangengineering.com/products/spare-parts",
   },
 };
 

@@ -26,7 +26,7 @@ export const BannerHome = () => {
         loading="eager"
         sx={{
           width: "100%",
-          height: { xs: "450px", md: "634px" },
+          height: { xs: "500px", md: "634px" },
           objectFit: "cover",
           opacity: { xs: 0.4, md: 1 },
         }}
@@ -73,14 +73,32 @@ export const BannerHome = () => {
             width: "90%",
           }}
         >
-          Precision Engineering for Advanced Process Solutions
+          Encapsulation and Coating Machines from the Global Leaders in Encapsulation
         </Typography>
+
+         <Typography
+              variant="subtitle1"
+              component="p"
+              sx={{
+                 position: "absolute",
+                  top: "367px",
+                  left: "24px",
+                fontFamily: "Jost",
+                fontSize: { xs: "16px", md: "22px" },
+                fontWeight: 400,
+                lineHeight: 1.5,
+                color: "white",
+                pt: "15px",
+              }}
+            >
+              Beads that dissolve, exfoliate or burst with colour and fragrance, from the market leaders in actives coating.
+            </Typography>
 
         <Button
           variant="contained"
           sx={{
             position: "absolute",
-            top: "380px",
+            top: "444px",
             left: "24px",
             width: "120px",
             height: "33px",
@@ -182,15 +200,30 @@ export const BannerHome = () => {
                 variant="h1"
                 sx={{
                   fontFamily: "Jost-sb",
-                  fontSize: "54px",
+                  fontSize: "45px",
                   fontWeight: 500,
                   lineHeight: 1.3,
                   pt: "15px",
                   color: "white",
                 }}
               >
-                Precision Engineering for Advanced Process Solutions
+                Encapsulation and Coating Machines from the Global Leaders in Encapsulation
               </Typography>
+
+              <Typography
+              variant="subtitle1"
+              component="p"
+              sx={{
+                fontFamily: "Jost",
+                color: "white",
+                fontSize: { xs: "16px", md: "22px" },
+                fontWeight: 400,
+                lineHeight: 1.5,
+                pt: "18px",
+              }}
+            >
+             Beads that dissolve, exfoliate or burst with colour and fragrance, from the market leaders in actives coating.
+            </Typography>
 
               <Link href="/product" style={{ textDecoration: "none" }}>
                 <Button

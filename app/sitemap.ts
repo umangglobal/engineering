@@ -122,7 +122,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: "https://www.u.com/faqs",
+      url: "https://www.umangengineering.com/faqs",
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
@@ -288,7 +288,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: "https://www.umangengineering.com/product-single/spare-parts",
+      url: "https://www.umangengineering.com/products/spare-parts",
       lastModified,
       changeFrequency: "weekly",
       priority: 0.9,

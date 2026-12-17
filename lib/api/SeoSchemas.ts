@@ -47,6 +47,12 @@ export const OrganizationSchema = {
   "@type": "Organization",
   "name": "Umang Engineering",
   "legalName": "Umang Global Group Pvt. Ltd.",
+  "slogan": "Machines from the global leaders in encapsulation",
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Umang Global Group Pvt. Ltd.",
+    "url": "https://www.umangglobal.com",
+  },
   "url": "https://www.umangengineering.com",
   "logo": "https://www.umangengineering.com/assets/images/logo.svg",
   "image": "https://www.umangengineering.com/assets/images/home/abouthome.webp",

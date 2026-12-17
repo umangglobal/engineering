@@ -46,7 +46,7 @@ export default function ProductPage() {
         BreadcrumbsCurrent="Product"
         BannerImg="products/ProductBannerMain.webp"
         BannerHeading="Our Products"
-        BannerCaption="Explore Our Branded Encapsulation Products."
+        BannerCaption="Built and Proven by Umang, Global Leaders in Encapsulation."
       />
 
       <Container>
