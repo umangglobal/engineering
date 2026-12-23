@@ -1,0 +1,18 @@
+[
+  { "source": "/products", "destination": "/product", "statusCode": 301 },
+  { "source": "/industries", "destination": "/solutions", "statusCode": 301 },
+  { "source": "/production-plant", "destination": "/capabilities", "statusCode": 301 },
+  { "source": "/management-team", "destination": "/leadership-team", "statusCode": 301 },
+  { "source": "/history", "destination": "/about-us", "statusCode": 301 },
+  { "source": "/contract-manufacturing", "destination": "/bulk-contract-manufacturing", "statusCode": 301 },
+  { "source": "/news", "destination": "/news-exhibition", "statusCode": 301 },
+  { "source": "/mission-and-vision", "destination": "/mission-vision", "statusCode": 301 },
+  { "source": "/certification", "destination": "/certificates", "statusCode": 301 },
+  { "source": "/catalog-downloads", "destination": "/catalogue-brochures", "statusCode": 301 },
+  { "source": "/information/medi-pharma-expo", "destination": "/news-exhibitions/medi-pharma-expo-vietnam-2018", "statusCode": 301 },
+  { "source": "/co-development-projects", "destination": "/co-development-project", "statusCode": 301 },
+  { "source": "/information/cosmotech-expo", "destination": "/news-exhibitions/cosmotech-expo-2019", "statusCode": 301 },
+  { "source": "/request-a-quote", "destination": "/free-quote", "statusCode": 301 },
+  { "source": "/information/HPCI-EXHIBITION-INDIA-MUMBAI", "destination": "/news-exhibitions/hpci-exhibition-india-2018", "statusCode": 301 },
+  { "source": "/information/arab-pharma-manufactures-jordan-2024", "destination": "/news-exhibitions/arab-pharma-manufactures-2024", "statusCode": 301 }
+]

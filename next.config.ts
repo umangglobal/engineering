@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { withLingo } from "@lingo.dev/compiler/next";
+import redirectList from "./redirects.json";
 
 const svgRule = {
   loaders: ["@svgr/webpack"],
@@ -11,6 +12,9 @@ const nextConfig: NextConfig = {
     rules: {
       "*.svg": svgRule,
     },
+  },
+  async redirects() {
+    return redirectList;
   },
   webpack(config) {
     config.module.rules.push({
