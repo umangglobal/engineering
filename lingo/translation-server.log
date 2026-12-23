@@ -18902,3 +18902,31 @@ Please retry in 48.103463367s.
 2026-12-23T05:45:30.418Z [DEBUG] [Lingo.dev] 🔄 Hashes: 04bbce843f7a, 751bdbc2d3e4, 2bfc3be8db8e, 4b5495566530, e2e08f61fa47, f68ab51ca8fa, d54e5d428944, f1a1040ce398, ac16b9c5f964, 4e1f9fd94e9a, 0eed0fb367a1, 5e5bdaad7ca0, e680a9bffbcd, 831b4aaeb270, 960bb85a0f7e, 50fec1a9e7b4, 1f12cb09accd, e16b1bf5a842, 46fd51ceffe8, 937d7911d88a, 49132627a767, 5a6a936dfef9, 4fede9e34789, 4211789588f7, ea415d4e185a, 9c3a841af187, 223abfd8ce7a, 8b5b30ef76b6, e205e1b7d0eb, d855d31f77cb, 6213dd768099, f735b2c74608, 7e87a13fe47b, 5525f5b2a386, f4b2a5db1800, e3a124a7a8ee
 2026-12-23T05:45:30.420Z [DEBUG] [Lingo.dev] [BUSY] Server is now busy (1 active)
 2026-12-23T05:45:30.919Z [DEBUG] [Lingo.dev] [IDLE] Server is now idle
+2026-12-23T05:53:28.167Z [INFO] [Lingo.dev] Port 60000 is available, starting new server...
+2026-12-23T05:53:29.715Z [INFO] [Lingo.dev] 🔧 Initializing translator...
+2026-12-23T05:53:29.717Z [DEBUG] [Lingo.dev] Starting translation server on port 60000
+2026-12-23T05:53:29.731Z [INFO] [Lingo.dev] Translation server listening on http://127.0.0.1:60000
+2026-12-23T05:53:29.737Z [INFO] [Lingo.dev] WebSocket server initialized
+2026-12-23T05:55:32.373Z [INFO] [Lingo.dev] 🔧 Initializing translator...
+2026-12-23T05:55:32.539Z [DEBUG] [Lingo.dev] Starting translation server on port 60000
+2026-12-23T05:55:32.620Z [INFO] [Lingo.dev] Translation server listening on http://127.0.0.1:60000
+2026-12-23T05:55:32.625Z [INFO] [Lingo.dev] WebSocket server initialized
+2026-12-23T05:55:32.629Z [DEBUG] [Lingo.dev] Reloaded metadata: 379 entries
+2026-12-23T05:55:32.631Z [DEBUG] [Lingo.dev] Reloaded metadata: 379 entries
+2026-12-23T05:55:32.633Z [INFO] [Lingo.dev] Translating all 379 entries to de
+2026-12-23T05:55:32.635Z [INFO] [Lingo.dev] Translating all 379 entries to es
+2026-12-23T05:55:32.679Z [DEBUG] [Lingo.dev] Reloaded metadata: 379 entries
+2026-12-23T05:55:32.680Z [DEBUG] [Lingo.dev] Reloaded metadata: 379 entries
+2026-12-23T05:55:32.682Z [DEBUG] [Lingo.dev] Reloaded metadata: 379 entries
+2026-12-23T05:55:32.684Z [DEBUG] [Lingo.dev] Reloaded metadata: 379 entries
+2026-12-23T05:55:32.685Z [DEBUG] [Lingo.dev] Reloaded metadata: 379 entries
+2026-12-23T05:55:32.687Z [DEBUG] [Lingo.dev] Reloaded metadata: 379 entries
+2026-12-23T05:55:32.689Z [DEBUG] [Lingo.dev] Reloaded metadata: 379 entries
+2026-12-23T05:55:32.691Z [INFO] [Lingo.dev] Translating all 379 entries to hi
+2026-12-23T05:55:32.692Z [INFO] [Lingo.dev] Translating all 379 entries to fr
+2026-12-23T05:55:32.694Z [INFO] [Lingo.dev] Translating all 379 entries to zh
+2026-12-23T05:55:32.696Z [INFO] [Lingo.dev] Translating all 379 entries to ar
+2026-12-23T05:55:32.698Z [INFO] [Lingo.dev] Translating all 379 entries to pt
+2026-12-23T05:55:32.699Z [INFO] [Lingo.dev] Translating all 379 entries to ja
+2026-12-23T05:55:32.701Z [INFO] [Lingo.dev] Translating all 379 entries to ru
+2026-12-23T05:55:40.243Z [INFO] [Lingo.dev] Translation server stopped
