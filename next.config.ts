@@ -14,7 +14,7 @@ const nextConfig: NextConfig = {
     },
   },
   async redirects() {
-    return redirectList;
+    return redirectList.map((r) => ({ ...r, statusCode: 301 as const }));
   },
   webpack(config) {
     config.module.rules.push({
